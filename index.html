@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>API Table</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <table>
+        <thead>
+            <tr>
+                <th>#</th>
+                <th>API Name</th>
+                <th>Endpoint URL</th>
+                <th>HTTP Method</th>
+                <th>What Data Did You Get? (Simple Explanation)</th>
+                <th>Response Type (Object / Multiple Objects)</th>
+                <th>Screenshot Attached? (Yes)</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td>JSON placeholder</td>
+                <td>https://jsonplaceholder.typicode.com/posts/1</td>
+                <td>GET</td>
+                <td>This API retrieves the details of a single post (post ID 1), including its title, content, and the user who created it.</td>
+                <td>object</td>
+                <td>Yes</td>
+            </tr>
+
+            <tr>
+                <td>2</td>
+                <td>PokeApi</td>
+                <td>https://pokeapi.co/api/v2/pokemon</td>
+                <td>GET</td>
+                <td>This API returns a list of Pokémon names with URLs that you can use to fetch each Pokémon’s full details.</td>
+                <td>multiple objects</td>
+                <td>Yes</td>
+            </tr>
+
+            <tr>
+                <td>3</td>
+                <td>REST Countries API</td>
+                <td>https://restcountries.com/v3.1/all</td>
+                <td>GET</td>
+                <td>This API returns a list of all countries in the world, where each country is a JSON object containing nested data like name, population, region, flags, and currencies.</td>
+                <td>Multiple objects</td>
+                <td>Yes</td>
+            </tr>
+
+            <tr>
+                <td>4</td>
+                <td>Lorem Picsum</td>
+                <td>https://picsum.photos/v2/list</td>
+                <td>GET</td>
+                <td>This API returns a list of images, where each object contains details like the image ID, author, width, height, URL, and a direct download link.</td>
+                <td>multiple objects</td>
+                <td>Yes</td>
+            </tr>
+
+            <tr>
+                <td>5</td>
+                <td>OpenWeatherMap API</td>
+                <td>https://api.openweathermap.org/data/2.5/weather?q=London&appid=YOUR_API_KEY</td>
+                <td>GET</td>
+                <td>This API returns the current weather for London, including nested details like temperature, humidity, wind, weather conditions, and coordinates, all inside a single JSON object.</td>
+                <td>multiple objects</td>
+                <td>Yes</td>
+            </tr>
+        </tbody>
+    </table>
+
+</body>
+</html>
